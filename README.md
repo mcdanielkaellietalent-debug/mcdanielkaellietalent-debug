@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi, I'm Mc Daniel 👋
 
-<!--
-**mcdanielkaellietalent-debug/mcdanielkaellietalent-debug** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Talent Acquisition Specialist | Technical Recruiter
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a Talent Acquisition Specialist passionate about connecting exceptional professionals with innovative companies across engineering and technology.
+
+### 🔍 Areas I Recruit For
+- Software Engineering
+- AI & Machine Learning
+- Cybersecurity
+- Cloud & DevOps
+- Data Engineering
+- Manufacturing Engineering
+- Engineering Leadership
+
+### 💼 What I Do
+- Talent Sourcing
+- Executive Search
+- Candidate Screening
+- Technical Recruiting
+- Recruitment Strategy
+- Passive Candidate Engagement
+
+### 🤝 Let's Connect
+
+📧 **Email:** mcdanielkaellietalent@gmail.com
+
+I'm always interested in connecting with talented engineers, technology leaders, and professionals who are open to exciting career opportunities.
